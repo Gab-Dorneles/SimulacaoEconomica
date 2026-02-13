@@ -1,0 +1,14 @@
+C:\Users\70183371194\source\repos\SimulacaoEconomica\SimulacaoEconomica\bin\Debug\net10.0\SimulacaoEconomica.exe
+C:\Users\70183371194\source\repos\SimulacaoEconomica\SimulacaoEconomica\bin\Debug\net10.0\SimulacaoEconomica.deps.json
+C:\Users\70183371194\source\repos\SimulacaoEconomica\SimulacaoEconomica\bin\Debug\net10.0\SimulacaoEconomica.runtimeconfig.json
+C:\Users\70183371194\source\repos\SimulacaoEconomica\SimulacaoEconomica\bin\Debug\net10.0\SimulacaoEconomica.dll
+C:\Users\70183371194\source\repos\SimulacaoEconomica\SimulacaoEconomica\bin\Debug\net10.0\SimulacaoEconomica.pdb
+C:\Users\70183371194\source\repos\SimulacaoEconomica\SimulacaoEconomica\obj\Debug\net10.0\SimulacaoEconomica.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\70183371194\source\repos\SimulacaoEconomica\SimulacaoEconomica\obj\Debug\net10.0\SimulacaoEconomica.AssemblyInfoInputs.cache
+C:\Users\70183371194\source\repos\SimulacaoEconomica\SimulacaoEconomica\obj\Debug\net10.0\SimulacaoEconomica.AssemblyInfo.cs
+C:\Users\70183371194\source\repos\SimulacaoEconomica\SimulacaoEconomica\obj\Debug\net10.0\SimulacaoEconomica.csproj.CoreCompileInputs.cache
+C:\Users\70183371194\source\repos\SimulacaoEconomica\SimulacaoEconomica\obj\Debug\net10.0\SimulacaoEconomica.dll
+C:\Users\70183371194\source\repos\SimulacaoEconomica\SimulacaoEconomica\obj\Debug\net10.0\refint\SimulacaoEconomica.dll
+C:\Users\70183371194\source\repos\SimulacaoEconomica\SimulacaoEconomica\obj\Debug\net10.0\SimulacaoEconomica.pdb
+C:\Users\70183371194\source\repos\SimulacaoEconomica\SimulacaoEconomica\obj\Debug\net10.0\SimulacaoEconomica.genruntimeconfig.cache
+C:\Users\70183371194\source\repos\SimulacaoEconomica\SimulacaoEconomica\obj\Debug\net10.0\ref\SimulacaoEconomica.dll
